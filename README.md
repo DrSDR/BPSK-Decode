@@ -2,6 +2,12 @@
 
 fs = 48khz
 
+40 samples per bit
+
+total samples = 40 * 144
+
+
+
 
 bit 1 = 180 degrees,   I = -1,  Q = 0
 
